@@ -3,7 +3,7 @@ import { ReporteService } from "@/services/ReporteService";
 
 export async function GET() {
   try {
-    const data = await ReporteService.obtenerReservacionesDetalladas();
+    const data = await ReporteService.obtenerSuscripcionesActivas();
     return NextResponse.json({ success: true, total: data.length, data });
   } catch (error) {
     return NextResponse.json(
